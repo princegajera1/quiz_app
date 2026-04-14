@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Which language is used to style web pages?",
+    option1: "HTML",
+    option2: "JQuery",
+    option3: "CSS",
+    option4: "XML",
+    ans: 3,
+  },
+  {
+    question: "Which is not a programming language?",
+    option1: "Python",
+    option2: "Java",
+    option3: "HTML",
+    option4: "C++",
+    ans: 3,
+  },
+  {
+    question: "Which company developed React?",
+    option1: "Google",
+    option2: "Facebook",
+    option3: "Microsoft",
+    option4: "Apple",
+    ans: 2,
+  },
+  {
+    question: "Which tag is used to create a link in HTML?",
+    option1: "<link>",
+    option2: "<a>",
+    option3: "<href>",
+    option4: "<url>",
+    ans: 2,
+  },
+  {
+    question: "Which hook is used for state in React?",
+    option1: "useEffect",
+    option2: "useState",
+    option3: "useRef",
+    option4: "useContext",
+    ans: 2,
+  },
+];
